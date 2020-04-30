@@ -1,0 +1,31 @@
+```diff
+-Description
++State of System:
+```
+Our original idea of building a full RPG while we were all working and going to school full time was a little over ambitious, so we had to reduce or design to a more manageable workload.
+
+The Good:
+Overall we built a working RPG that mostly follows our original design. We implemented Battle, Shop, Event, and Rest floors all of which work as we originally intended (with the exception of events, more on that later). Our game design is fairly intuitive with simple designs and choices, but we are now focusing on making the game more focused on when the player decides to change floors rather than combat focused. Our original idea for event floors was to have multiple possible events each with several possible outcomes based on the player's actions. This had to be reduced for time. Now, instead we have one event that allows you to mine gold at the cost of time.
+
+The Bad:
+The main part of the game we simplified was how characters functioned. Originally each had several attributes and would level up as the game progressed to get stronger. Instead players now only have health, attack, and defense; and instead of leveling up with xp gained from combat, the players gain power from buying items in shops.
+
+The Ugly:
+None of us are art or digital design majors and it felt weird to ask other people to help with homework for a class they weren't in. This means that our sprites and backgrounds were pulled from google, and we did the best we could with what we got. It's not very pretty, but it's serviceable. If we were to release this app to the public, we would need to hire someone to do proper art for us.
+
+```diff
+-Documentation:
++Code Documentation:
+```
+```diff
++Scrum
+```
+```diff
++Comunications
+```
+Android Studio:
+
+JUnit: We opted to go for a modular testing style, manually testing things as they were completed.
+
+Git/github:
+
