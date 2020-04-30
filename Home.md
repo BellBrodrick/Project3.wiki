@@ -24,12 +24,20 @@ None of us are art or digital design majors and it felt weird to ask other peopl
 ```diff
 +Scrum
 ```
+
 ```diff
 +Comunications
 ```
 Android Studio:
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfAndroidStudio.png)
 
 JUnit: We opted to go for a modular testing style, manually testing things as they were completed.
 
-Git/github:
+Git/github: We have a github repository up with multiple commits shown
+
+ZenHub:
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfZenHub.png)
+
+Slack: We used discord instead
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfDiscordUse.png)
 
