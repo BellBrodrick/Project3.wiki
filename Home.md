@@ -1,5 +1,9 @@
 ```diff
 -Description
++Documentation:
+```
+[Design Doc](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/Proposal%20Document.pdf)
+```diff
 +State of System:
 ```
 Our original idea of building a full RPG while we were all working and going to school full time was a little over ambitious, so we had to reduce or design to a more manageable workload.
