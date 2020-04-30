@@ -39,5 +39,6 @@ ZenHub:
 ![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfZenHub.png)
 
 Slack: We used discord instead
+Work session [here](https://youtu.be/bKPhzaQrLFM)
 ![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfDiscordUse.png)
 
