@@ -25,6 +25,13 @@ None of us are art or digital design majors and it felt weird to ask other peopl
 ```diff
 +Scrum
 ```
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ZenHub.png)
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ZenHub2.png)
+Ryan: Item Class Design, Character Class Design, Database lead, Balance Design
+Tristan: Code Review, UI and Backend Integration, Database Assist
+Jordan: All Floor Classes, Balance Assist
+Chongyuan: UI design
+
 Example of the start of a work session:
 [Work session](https://youtu.be/bKPhzaQrLFM)
 
@@ -34,7 +41,8 @@ Example of the start of a work session:
 Android Studio:
 ![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfAndroidStudio.png)
 
-JUnit: We opted to go for a modular testing style, manually testing things as they were completed.
+JUnit: 
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/JUnitOutput.png)
 
 Git/github: We have a github repository up with multiple commits shown
 
