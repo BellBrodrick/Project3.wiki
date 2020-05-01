@@ -27,9 +27,13 @@ None of us are art or digital design majors and it felt weird to ask other peopl
 ```
 ![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ZenHub.png)
 ![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ZenHub2.png)
+
 Ryan: Item Class Design, Character Class Design, Database lead, Balance Design
+
 Tristan: Code Review, UI and Backend Integration, Database Assist
+
 Jordan: All Floor Classes, Balance Assist
+
 Chongyuan: UI design
 
 Example of the start of a work session:
