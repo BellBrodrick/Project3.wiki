@@ -25,6 +25,8 @@ None of us are art or digital design majors and it felt weird to ask other peopl
 ```diff
 +Scrum
 ```
+Example of the start of a work session:
+[Work session](https://youtu.be/bKPhzaQrLFM)
 
 ```diff
 +Comunications
@@ -43,3 +45,17 @@ Slack: We used discord instead
 Work session [here](https://youtu.be/bKPhzaQrLFM)
 ![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/ProofOfDiscordUse.png)
 
+```diff
+-Working and Testing:
++Testing:
+```
+We have Junit testing in the tests folder for the Item, Character, and various floor classes. After those were tested, the CreateNewGame class (Essentially a driver) was tested by repeated compilation.
+
+```diff
++Database Instance
+```
+Before Entry
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/PreEntryDatabase.png)
+
+As you can see "ForEample" was added with a score of 4
+![](https://github.com/TBrodrick/Project3/blob/master/Project3DesignDocs/PostEntryDatabase.png)
