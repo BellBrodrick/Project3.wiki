@@ -21,6 +21,7 @@ None of us are art or digital design majors and it felt weird to ask other peopl
 -Documentation:
 +Code Documentation:
 ```
+[Link to JavaDoc Index](http://csweb01.csueastbay.edu/~kk9229/Project3JavaDoc/)
 ```diff
 +Scrum
 ```
