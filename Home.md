@@ -52,6 +52,20 @@ Work session [here](https://youtu.be/bKPhzaQrLFM)
 We have Junit testing in the tests folder for the Item, Character, and various floor classes. After those were tested, the CreateNewGame class (Essentially a driver) was tested by repeated compilation.
 
 ```diff
++Work Instances:
+```
+![Game Start](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172654_DungeonCrawlerGame.jpg)
+![Game Login](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172702_DungeonCrawlerGame.jpg)
+![Game Tutorial](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172724_DungeonCrawlerGame.jpg)
+![Beginning Shop Floor](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172734_DungeonCrawlerGame.jpg)
+![Shop Floor Equip Screen](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172746_DungeonCrawlerGame.jpg)
+![Shop Floor Item Purchased](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172757_DungeonCrawlerGame.jpg)
+![Beginning Battle Floor](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172816_DungeonCrawlerGame.jpg)
+![Battle Floor Complete Screen](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172824_DungeonCrawlerGame.jpg)
+![Rest Floor](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-172917_DungeonCrawlerGame.jpg)
+![Mining Event Floor](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-173046_DungeonCrawlerGame.jpg)
+![Game Over Screen](https://github.com/TBrodrick/SE2020Project3/blob/master/Screenshot_20200430-173201_DungeonCrawlerGame.jpg)
+```diff
 +Database Instance
 ```
 Before Entry
